@@ -1,4 +1,4 @@
-<h1>Hi, I'm Luis! <br/><a href="https://github.com/joshmadakor1">Web Programmer</a>, <a href="https://www.linkedin.com/in/joshmadakor/">Software Developerl</a>, <a href="https://www.youtube.com/c/joshmadakor">YouTuber</a></h1>
+<h1>Hi, I'm Luis! <br/><a href="https://github.com/joshmadakor1">Web Programmer</a>, <a href="https://www.linkedin.com/in/joshmadakor/">Software Developer</a>, <a href="https://www.youtube.com/c/joshmadakor">YouTuber</a></h1>
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
